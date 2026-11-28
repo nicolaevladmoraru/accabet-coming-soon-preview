@@ -78,6 +78,10 @@
     if (!accepted || read() === 'rejected') return;
     const link = event.target.closest?.('a[href]');
     if (!link) return;
+    if (link.href === 'https://play.google.com/store/apps/details?id=com.accabet.accabet') {
+      window.gtag('event', 'google_play_click');
+      return;
+    }
     const official = {
       'https://www.instagram.com/accabet.official/': 'instagram',
       'https://www.facebook.com/people/AccaBet/61596018952152/': 'facebook',
